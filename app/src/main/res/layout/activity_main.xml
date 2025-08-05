@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#FFF8E1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="Recipe Finder"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FF5722"
+        android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:text="Enter Ingredients :"
+        android:textSize="18sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/ingredientsInput"
+        android:hint="e.g. tomato, onion, cheese"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/findRecipesButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Find Recipes"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#FF5722"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
+
+
+    <Button
+        android:id="@+id/vegButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Veg"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp" />
+
+
+    <Button
+        android:id="@+id/nonVegButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Non-Veg"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#F44336"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/viewFavoritesButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="View Favorites"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#FF5722"
+        android:layout_gravity="center_horizontal" />
+</LinearLayout>
